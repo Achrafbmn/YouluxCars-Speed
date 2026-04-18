@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Youlux Cars Speed — Additional Options</title>
+    <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html">
+          <img src="assets/Logo.jpeg" alt="Logo" style="height: 50px; border-radius: 8px;" />
+          <span style="margin-left: 12px; font-weight: 700; font-size: 1.2rem; background: linear-gradient(135deg, #0b4a6f, #2563eb); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">YouLux Cars Speed</span>
+        </a>
+        <nav class="main-nav" id="mainNav">
+          <ul>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#fleet">Fleet</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="nav-right">
+          <label for="currencySelect" class="currency-label">Currency</label>
+          <select id="currencySelect" aria-label="Select currency">
+            <option value="MAD">MAD</option>
+            <option value="USD">USD</option>
+            <option value="EUR">EUR</option>
+          </select>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="section extras container">
+        <h2>Additional Options</h2>
+        <p class="section-intro">Customize your rental with our optional extras</p>
+        
+        <div id="extrasInfo" class="extras-info"></div>
+
+        <form id="extrasForm" class="extras-form">
+          <div class="extras-list" id="extrasList">
+            <!-- Options will be rendered here by JS -->
+          </div>
+
+          <div class="extras-summary" id="extrasSummary">
+            <h4>Summary</h4>
+            <div id="summaryDetails"></div>
+            <div class="extras-actions">
+              <a id="backBtn" class="btn ghost">Back</a>
+              <button type="submit" class="btn primary">Continue</button>
+            </div>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="year"></span> Youlux Cars Speed — All rights reserved.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Instagram">IG</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

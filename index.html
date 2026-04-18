@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>YouLux Cars Speed | Location de voitures Casablanca Aéroport</title>
+    <meta name="description" content="Location voiture Casablanca. Transfert aéroport Mohamed V. Assurance tout risque, conducteur gratuit, kilométrage illimité. Livraison hôtel et ville. Réservation WhatsApp 24/7." />
+    <meta name="keywords" content="location voiture Casablanca, location voiture aéroport Casablanca, transfert aéroport Casablanca, YouLux Cars Speed, louer voiture Maroc" />
+    <meta name="robots" content="index, follow" />
+    <meta name="language" content="fr, en" />
+    <meta property="og:title" content="YouLux Cars Speed | Location de voitures Casablanca" />
+    <meta property="og:description" content="Assurance tout risque, conducteur gratuit, kilométrage illimité. Réservation WhatsApp 24/7." />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href="https://youluxcarsspeed.com/" />
+    <link rel="icon" type="image/jpeg" href="assets/Logo.jpeg">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#">
+          <img src="assets/Logo.jpeg" alt="Logo" style="height: 50px;"/>
+          <span style="margin-left: 12px; font-weight: 700; font-size: 1.2rem;">YouLux Cars Speed</span>
+        </a>
+        <nav class="main-nav" id="mainNav">
+          <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#fleet">Fleet</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="nav-right">
+          <label for="currencySelect" class="currency-label">Currency</label>
+          <select id="currencySelect" aria-label="Select currency">
+            <option value="MAD">MAD</option>
+            <option value="USD">USD</option>
+            <option value="EUR">EUR</option>
+          </select>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero hero-large">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1>Safe & Comfortable Youlux Cars Speed — 24/7</h1>
+            <p>Professional drivers, modern fleet and transparent pricing. Airport transfers, hourly hires and long-distance trips across Morocco.</p>
+            <ul class="hero-features">
+              <li>Licensed professional drivers</li>
+              <li>Flight tracking for airport pickups</li>
+              <li>Competitive rates — pay in MAD, USD or EUR</li>
+            </ul>
+            <div class="hero-ctas">
+              <a class="btn primary" href="#fleet">Our fleet</a>
+              <a class="btn ghost" href="#contact">Contact us</a>
+            </div>
+          </div>
+          <aside class="hero-booking">
+            <form id="bookingForm" class="booking-form">
+                <h3>Find available cars</h3>
+                <label>Pickup time
+                  <input type="datetime-local" name="start" required />
+                </label>
+                <label>Return time
+                  <input type="datetime-local" name="end" required />
+                </label>
+                <label>Passengers
+                  <input type="number" name="passengers" min="1" value="1" />
+                </label>
+                <button class="btn primary" type="submit">Search</button>
+              </form>
+          </aside>
+        </div>
+      </section>
+
+       <section id="services" class="section services container">
+        <h2>Our Services</h2>
+        <div class="services-decor">
+          <img src="assets/Decor1.jpeg" alt="Service decoration" />
+          <img src="assets/Decor2.jpeg" alt="Service decoration" />
+        </div>
+        <div class="grid services-grid">
+          <article class="card">
+            <h3>Airport Transfer</h3>
+            <p>Timely pickups and comfortable rides to and from all airports.</p>
+          </article>
+          <article class="card">
+            <h3>Call Centre Service 24/24</h3>
+            <p>Always available support for all your booking and assistance needs.</p>
+          </article>
+          <article class="card">
+            <h3>Long Distance</h3>
+            <p>Intercity trips with experienced drivers and well-maintained cars.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="fleet" class="section fleet container">
+        <h2>Youlux Cars Speed Fleet</h2>
+        <div class="grid fleet-grid">
+          <div class="fleet-card">
+            <img src="assets/Dacia-Logan.jpeg" alt="Dacia Logan" />
+            <h4>Dacia Logan</h4>
+            <p>Reliable and economical sedan.</p>
+            <p class="price" data-price="300">From <span class="price-value">300</span> <span class="currency">MAD</span></p>
+          </div>
+          <div class="fleet-card">
+            <img src="assets/Clio5.jpeg" alt="Renault Clio" />
+            <h4>Renault Clio</h4>
+            <p>Modern comfort and great fuel economy.</p>
+            <p class="price" data-price="350">From <span class="price-value">350</span> <span class="currency">MAD</span></p>
+          </div>
+          <div class="fleet-card">
+            <img src="assets/Dacia-Jogger.jpeg" alt="Dacia Jogger" />
+            <h4>Dacia Jogger</h4>
+            <p>Spacious 7 seats for families and groups.</p>
+            <p class="price" data-price="400">From <span class="price-value">400</span> <span class="currency">MAD</span></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact container">
+        <h2>Contact Us</h2>
+        <div class="contact-grid">
+          <form id="contactForm" class="contact-form">
+            <div class="form-row">
+              <input type="text" name="name" placeholder="Your name" required />
+              <input type="email" name="email" placeholder="Email" required />
+            </div>
+            <div class="form-row">
+              <input type="tel" name="phone" placeholder="Phone" />
+            </div>
+            <div class="form-row">
+              <textarea name="message" rows="4" placeholder="Message" required></textarea>
+            </div>
+            <div class="form-row">
+              <button class="btn primary" type="submit">Send message</button>
+            </div>
+          </form>
+          <div class="contact-info">
+            <p><strong>Phone:</strong> +212 6 60 12 11 35 <br> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; +212 6 31 04 01 03</p>
+            <p><strong>Email:</strong> Youluxcarsspeed@Gmail.com</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="year"></span> Youlux Cars Speed — All rights reserved.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Instagram">IG</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <a class="whatsapp-float" href="https://wa.me/212660121135" target="_blank" rel="noopener noreferrer" aria-label="Contact on WhatsApp">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path fill="#fff" d="M20.52 3.48A11.9 11.9 0 0 0 12 0C5.373 0 .013 5.36.01 12c0 2.116.554 4.187 1.606 6.021L0 24l6.2-1.59A11.94 11.94 0 0 0 12 24c6.627 0 12-5.373 12-12 0-3.205-1.254-6.22-3.48-8.52zM12 21.5c-1.76 0-3.47-.47-4.98-1.36l-.36-.21-3.68.94.98-3.58-.23-.37A9.48 9.48 0 0 1 2.5 12c0-5.25 4.25-9.5 9.5-9.5S21.5 6.75 21.5 12 17.25 21.5 12 21.5z"/>
+        <path fill="#25D366" d="M17.1 14.25c-.29-.15-1.72-.85-1.99-.95-.27-.1-.47-.15-.67.15-.2.29-.77.95-.95 1.15-.17.2-.34.22-.63.07-.29-.15-1.22-.45-2.33-1.44-.86-.76-1.44-1.7-1.61-1.99-.17-.29-.02-.45.13-.6.13-.13.29-.34.43-.51.15-.17.2-.29.3-.49.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.57-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.29-1.03 1.01-1.03 2.47 0 1.45 1.06 2.85 1.21 3.05.15.2 2.09 3.35 5.07 4.69 2.98 1.33 2.98.89 3.52.83.54-.07 1.72-.7 1.96-1.37.24-.68.24-1.26.17-1.37-.07-.1-.27-.15-.56-.3z"/>
+      </svg>
+    </a>
+  </body>
+</html>
